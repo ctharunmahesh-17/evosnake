@@ -1,0 +1,86 @@
+{
+  "schema": [
+    {
+      "name": "baseMoveSpeed",
+      "type": "number",
+      "label": "Base Snake Speed",
+      "default": 250,
+      "min": 160,
+      "max": 380,
+      "step": 10
+    },
+    {
+      "name": "venomCooldownBase",
+      "type": "number",
+      "label": "Venom Bolt Cooldown",
+      "default": 0.4,
+      "min": 0.15,
+      "max": 0.9,
+      "step": 0.05
+    },
+    {
+      "name": "maxHealth",
+      "type": "number",
+      "label": "Starting Max Health",
+      "default": 100,
+      "min": 60,
+      "max": 200,
+      "step": 10
+    },
+    {
+      "name": "fruitsPerEvolution",
+      "type": "number",
+      "label": "Fruits Per Evolution",
+      "default": 20,
+      "min": 5,
+      "max": 30,
+      "step": 1
+    },
+    {
+      "name": "fruitSpawnCount",
+      "type": "number",
+      "label": "Active Fruits Target",
+      "default": 4,
+      "min": 1,
+      "max": 8,
+      "step": 1
+    },
+    {
+      "name": "bossBaseHp",
+      "type": "number",
+      "label": "Boss Base HP",
+      "default": 420,
+      "min": 200,
+      "max": 800,
+      "step": 20
+    },
+    {
+      "name": "defaultMusicVolume",
+      "type": "number",
+      "label": "Default Music Volume",
+      "default": 0.35,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "name": "defaultSfxVolume",
+      "type": "number",
+      "label": "Default SFX Volume",
+      "default": 0.6,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    }
+  ],
+  "values": {
+    "baseMoveSpeed": 250,
+    "venomCooldownBase": 0.4,
+    "maxHealth": 100,
+    "fruitsPerEvolution": 20,
+    "fruitSpawnCount": 4,
+    "bossBaseHp": 420,
+    "defaultMusicVolume": 0.35,
+    "defaultSfxVolume": 0.6
+  }
+}
